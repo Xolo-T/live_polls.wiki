@@ -3,5 +3,5 @@
 * [MVP List](https://github.com/Solomon-T/live_polls/wiki/MVP-List)
 * [Schema](https://github.com/Solomon-T/live_polls/wiki/Schema)
 * [Sample State](https://github.com/Solomon-T/live_polls/wiki/Sample-State)
-* [Frontend routes and components]() 
+* [Frontend routes and components](https://github.com/Solomon-T/live_polls/wiki/Frontend-routes) 
 * [Backend routes]()
