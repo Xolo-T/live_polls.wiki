@@ -10,11 +10,11 @@ This app allows you to engage with an audience in a tap of a button. Polls can b
 ## 3. Polls (04/09/2020, 2 days)
 * Guest user
     * can create only one poll
-    * participants can respond more than once
 * Logged in users 
-    * can create a list polls 
-    * can view other polls
-    * participants can respond only once to a poll
+    * can create a list of polls 
+    * can view participants
+    * has a history of polls
+
 
 ## 4. Web URL to take poll (04/13/2020, 1 days)
 * User can visit url to take poll
