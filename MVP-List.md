@@ -23,7 +23,7 @@ This app allows you to engage with an audience in a tap of a button. Polls can b
 * Display the live updates of the poles
 
 ## 6. Group/Ungroup Polls (04/16/2020, 1 days)
-* A group of questions can be under a certain scope
+* Group of polls by category 
 
 ## 7. Production README (04/17/2020, 0.5 days)
 
