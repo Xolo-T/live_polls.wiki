@@ -8,12 +8,11 @@ This app allows you to engage with an audience in a tap of a button. Polls can b
 * Users will be limited to certain features when not logged in
 
 ## 3. Polls (04/09/2020, 2 days)
-* Guest user
-    * can create only one poll
 * Logged in users 
     * can create a list of polls 
     * can view participants
     * has a history of polls
+* Guest users can participate in a poll but can't create one
 
 
 ## 4. Web URL to take poll (04/13/2020, 1 days)
@@ -22,8 +21,8 @@ This app allows you to engage with an audience in a tap of a button. Polls can b
 ## 5. Live-update Poll view (04/14/2020, 2 days)
 * Display the live updates of the poles
 
-## 6. Group/Ungroup Polls (04/16/2020, 1 days)
-* Group of polls by category 
+## 6. Vote by text (04/16/2020, 1 days)
+* Users can use text message to vote  
 
 ## 7. Production README (04/17/2020, 0.5 days)
 
